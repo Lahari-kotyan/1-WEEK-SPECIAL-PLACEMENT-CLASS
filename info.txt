@@ -1,0 +1,50 @@
+Machine Learning Steps:
+-Valid data source
+-exploaratory data analysis
+   -Cleaning the dataset(null values,duplicate,wrong formats)
+   -Standardizing the data
+   -analysis:Distribution of the data,Correlation,Visulaization(Graphs)
+-Choose right ML Model for the problem
+-Vectorize or  factorize the data
+-Training the data to the Model
+-test the Model/validation of the Model
+-fine tuning the model
+
+
+
+Delhi                    5           
+Gurugram                 7           
+Indore                   1           
+Jaipur                   0           
+Kanpur                   3           
+Lucknow                  2           
+Noida                    6           
+Prayagraj                4           
+
+
+Corner Plot                 1              185
+Gated Society               4              196
+Highway Facing              2              221
+Main Road                   3              213
+Residential Lane            0              212
+
+
+No                       0           743
+Yes                      1           284
+
+
+Apartment                     0                493
+Duplex                        1                137
+Independent House             3                295
+Villa                         2                102
+
+Furnished            0             362
+Semi-Furnished       2             422
+Unfurnished          1             243
+
+
+
+
+Negative                  1            
+Neutral                   0            
+Positive                  2 
